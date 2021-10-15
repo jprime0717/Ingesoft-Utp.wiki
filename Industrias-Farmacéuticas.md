@@ -1,0 +1,1 @@
+**##en la farmacia es muy importante llevar un sistema de inventario permanente en el que se incluya una revisión física del stock **
