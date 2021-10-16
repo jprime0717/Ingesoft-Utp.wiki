@@ -79,10 +79,6 @@ Un buen software de gestión de inventario puede arreglar este problema y ademá
 
 ![Mercado](https://www.contigoentufarmacia.com/arxius/imatgesbutlleti/Contigoentufarmacia_Robotizacion_Farmacia_500x500.png)
 
-Los datos anteriores evidencian que la industria de los videojuegos es un lugar con oportunidades de negocio actuales o/a futuro donde hay un crecimiento en los ingresos en el desarrollo de videojuegos en diferentes dispositivos. Cada vez hay más personas jugando que están dispuestas a adquirir(comprar) videojuegos o gastar dinero en micro transacciones dentro de los juegos.
-
-![Generos ](https://media.slid.es/uploads/1978114/images/9019133/pasted-from-clipboard.png)
-
 
 Entregue los productos siempre a tiempo, optimice la planificación de recursos, adáptese a los cambios en los modelos de negocio y garantice la continuidad del negocio manteniendo su rentabilidad.
 
