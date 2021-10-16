@@ -77,261 +77,51 @@ Una gestión eficaz del inventario puede suponer la diferencia entre conseguir u
 ![Imagen 1.  software invent](https://intl-blog.imgix.net/wp-content/uploads/2019/03/Software-de-gesti%C3%B3n-de-inventarios.png)
 Un buen software de gestión de inventario puede arreglar este problema y además optimizar el estado de tu stock, manteniéndote al día de tus existencia y sabiendo qué pedidos tienes que hacer en cada momento. Te recomendamos encontrar una solución en los próximo meses para que no pierdas cientos, incluso miles, de euros en ingresos.
 
-![Mercado global de juegos 2021](https://www.contigoentufarmacia.com/arxius/imatgesbutlleti/Contigoentufarmacia_Robotizacion_Farmacia_500x500.png)
+![Mercado](https://www.contigoentufarmacia.com/arxius/imatgesbutlleti/Contigoentufarmacia_Robotizacion_Farmacia_500x500.png)
 
 Los datos anteriores evidencian que la industria de los videojuegos es un lugar con oportunidades de negocio actuales o/a futuro donde hay un crecimiento en los ingresos en el desarrollo de videojuegos en diferentes dispositivos. Cada vez hay más personas jugando que están dispuestas a adquirir(comprar) videojuegos o gastar dinero en micro transacciones dentro de los juegos.
 
-![Generos de juegos en dispositivos moviles](https://media.slid.es/uploads/1978114/images/9019133/pasted-from-clipboard.png)
+![Generos ](https://media.slid.es/uploads/1978114/images/9019133/pasted-from-clipboard.png)
 
 
 Entregue los productos siempre a tiempo, optimice la planificación de recursos, adáptese a los cambios en los modelos de negocio y garantice la continuidad del negocio manteniendo su rentabilidad.
 
 
-### 2.2 Declaración de problema
+### 2.2 administración de los inventarios
 
 
-El proyecto de juego de rol “El héroe de las eras” busca captar la atención de posibles jugadores que estén interesados en videojuegos en general y más en específico a videojuegos donde el jugador pueda controlar y tomar decisiones para el desarrollo de un personaje. Por lo general las personas juegan videojuegos como forma de entretenimiento, en el caso de “El héroe de las eras” este videojuego tiene elementos de gestión de personaje donde el jugador podrá interaccionar de formas diferentes con su personaje.
+La administración de inventarios es la aplicación de procedimientos y técnicas que tienen por objeto establecer, poner en efecto y mantener las cantidades más ventajosas de materias primas, producción en proceso, artículos terminados y otros inventarios, minimizando los costos a que den lugar, para contribuir a lograr los fines de la empresa. 
 
 
-### 2.3 Declaración de posición del proyecto
+### 2.3 Finalidad de la administración de los inventarios
 
 
-Para el usuario(jugador), que jugara “El héroe de las eras” que es un juego de rol que tiene como características principales tener elementos de personalización y gestión del personaje que el jugador creara. Otros juegos de este mismo género (JDR) suelen tener sistemas de gestión de personaje muy complejos haciendo difícil la entrada para nuevos jugadores, en cambio otra de las características de este videojuego es tener los elementos de gestión de forma simple para que jugadores no muy experimentados puedan jugar al juego sin tener muchas complicaciones, pero de forma que jugadores experimentados puedan de igual forma jugar este juego sin aburrirse.  
+La finalidad de la administración de inventarios tiene dos aspectos que se contraponen.
+Por una parte, se requiere minimizar la inversión del inventario, puesto que los recursos que no se destinan a ese fin se pueden invertir en otros proyectos aceptables de otro modo no se podrían financiar. Por la otra, hay que asegurarse de que la empresa cuente con inventario suficiente para hacer frente a la demanda cuando se presente y para que las operaciones de producción y venta funcionen sin obstáculos.   
 ***
 
-## 3: Descripciones de la parte interesada y del usuario
+### 3 ¿A qué detalles hay que prestar atención?
 
-### 3.1 Datos demográficos del mercado
+![atencion ](https://www.ionos.es/startupguide/fileadmin/StartupGuide/Teaser/accounting-businessman-t.jpg)
 
-Junto a los ingresos y gastos de jugadores en videojuegos también a crecido la cantidad de personas que juegan videojuegos, la gran mayoría en dispositivos móviles(Smartphones).
+Como cada empresa tiene sus propias necesidades, no existe un software de inventario ideal para cada caso. Aun así, hay una serie de aspectos que se tienen que analizar antes de optar por un programa u otro:
 
-Con estos datos es posible inferir que hay una gran cantidad de posibles jugadores tanto nuevos como antiguos dispuestos a jugar al juego de este proyecto. En caso de entretener al jugador es posible recibir reseñas positivas para mejorar el posicionamiento y la visibilidad del juego.
-
-
-![Global](https://newzoo.com/wp-content/uploads/2021/07/Newzoo_Global_Player_Forecast_June2021-1536x864.png)
-
-### 3.2 Resumen de la parte interesada
-
-**PI1**: Nombre: Inversionista
-
-Representación: Persona o grupo de personas que invierten en el desarrollo del videojuego de rol.
-
-Rol: Persona interesada en que el proyecto salga adelante y se desarrolle de forma correcta.
-
-***
-
-**PI2**: Nombre: Desarrollador
-
-Representación: Equipo de desarrollo
-
-Rol: Desarrollar los sistemas(funcionalidades) que tiene el videojuego de rol y que estos funcionen de forma correcta.
-
-***
-**PI3**: Nombre: Diseñador
-
-Representación: Equipo de diseño
-
-Rol: Diseñar la parte visual de los elementos del juego (personajes, habilidades, objetos) y las interfaces.
-***
-**PI4**: Jugador
+*Seguridad: toda la información acerca del inventario de la empresa va a estar recogida en el programa seleccionado. Si dicha información se pierde, la empresa no solo dejará de contar con datos esenciales para la toma de decisiones, sino que además tendría que solucionarlo gracias a una inversión monetaria cuantiosa. De ahí la importancia de considerar si la herramienta seleccionada cuenta con la protección adecuada (especialmente si los datos se almacenan en la nube) y ofrece la opción de hacer respaldos.
+*Precio: aunque sin duda resulta rentable a largo plazo, invertir en un programa de inventarios supone un gasto considerable. De ahí la importancia de calcular bien cuáles serán las necesidades de la empresa y seleccionar en consecuencia el programa más adecuado. De nada servirá invertir lo justo y no disponer de las funciones suficientes, aunque igual de poco efectivo sería pagar de más por funciones o características que la empresa no necesita.
+*Funciones incluidas: existen empresas que, bien por ser de un tamaño reducido o debido al sector al que pertenecen, no necesitan más que un registro del stock disponible con las entradas y salidas.Sin embargo, otras necesitan además una función para llevar un control de los proveedores o clientes o reportes continuos que faciliten la toma de decisiones.
+*Manejo: esnecesario calibrar también el nivel de conocimientos informáticos de los usuarios del programa. Si bien la mayoría ofrecen un manejo sencillo, puede ser interesante calcular el periodo de adaptación al nuevo programa y asegurarse de que se va a utilizar de forma óptima.
+*Servicio de atención y/o soporte: igualmente, es útil conocer si se dispone de servicios de atención al cliente, si es gratuito y si el contacto se establece por teléfono, email, chat, etc. Asimismo, la existencia de guías de uso o tutoriales son un punto que valorar.
+*Dispositivos: si quieres un acceso sin restricciones a la herramienta de gestión de almacenes, valora también que puedas entrar desde cualquier dispositivo. Muchos programas ofrecen una aplicación para sistemas Android y iOS.
 
 
-Representación: Usuarios
+### 4 Restricciones
 
-
-Rol: Personas hacia las cuales va dirigido el desarrollo del videojuego.
-***
-
-### 3.3 Resumen de usuario
-
-**U1**: Nombre: Jugador
-
-
-Descripción: Es la persona que comprara el videojuego e interactuara(jugara) con los elementos presentes. Estos elementos con los que podrá interactuar serian las partes de creación, gestión y evolución del personaje. 
-
-
-Parte interesada: PI4
-***
-
-### 3.4 Entorno de usuario
-
-* Al ser un videojuego single-player solo podrá interaccionar con los elementos presentes en el juego. 
-* Los elementos de RPG en el juego permiten que el jugador tome sus propias decisiones al momento de hacer algo en el juego, por lo que los objetivos y la duración de estos dependen del jugador.
-* El jugador necesitara un pc (Computador personal) con un mino de características para poder jugar al videojuego, con un sistema operativo Windows.
-* Para descargar el videojuego será necesario instalar primero una plataforma de distribución digital de videojuegos como Steam o Epic Games Store entre otras plataformas.
-
-### 3.5 Perfiles de parte interesada
-
-**PI1 Inversionista**
-
-Descripción: Persona que invierte en el desarrollo del videojuego de rol, y que estará pendiente del desarrollo de los elementos planteados en la propuesta del videojuego y que estos sean llevados a cabo de buena forma.
-
-Responsabilidades: Dar seguimiento al desarrollo del proyecto.
-
-Criterio de éxito: La finalización del desarrollo del videojuego de rol.
-
-Implicación: Revisar que el desarrollo se esté cumpliendo con lo especificado en la propuesta.
-
-Entregables: Los entregables serán los módulos definidos en los Backlogs y Sprints. Cada modulo puede ser una funcionalidad o elemento del videojuego.
-***
-
-**PI2 Desarrollador**
-
-Descripción: Persona que conoce sobre el desarrollo de videojuegos y en específico sobre los elementos que tiene un juego de rol.
-
-Responsabilidad: Desarrollar los elementos(funcionalidades) del videojuego e integrar las funcionalidades.
-
-Criterio de éxito: Desarrollar funcionalidades de forma correcta.
-
-Implicación: El desarrollador podrá hacer pruebas de diferentes funcionalidad con el fin de tener la menor cantidad de bugs (errores).
-***
-
-
-**PI3 Diseñador**
-
-Descripción: Persona que tendrá conocimientos sobre el diseño de videojuegos.
-
-Responsabilidad: Diseñar interfaces y elementos que tendrá el videojuego.
-
-Criterio de éxito: Diseñar interfaces que sean entendidas por los PI4 (Jugadores).
-
-implicación: El diseñador podrá hacer interfaces que sean coherentes y entendibles para las demás personas implicadas.
-***
-
-### 3.6 Perfiles de usuario
-**U1 Jugador nuevo**
-
-Descripción: Persona que busca jugar un juego sin importar el genero de este, y que no necesariamente conoce los elementos comunes que tiene un juego de rol.
-
-Criterio de éxito: Que el jugador compre y juegue al videojuego de rol.
-
-Implicación: Que se interese sobre el juego y continue jugando al pasar el tiempo.
+**R1**: 
 
 ***
 
-**U1 Jugador experimentado**
-
-Descripción: Persona que a jugado otros juegos del mismo género (RPG) y que tiene conocimiento acerca de los elementos que tienen estos juegos. 
-
-Criterio de éxito: Que el jugador recomiende el juego a otras personas.
-
-implicación: Puede dar feedback sobre los elementos del videojuego como funcionalidades o diseño.  
-
-***
-
-## 4: Visión general del proyecto
-
-Sistema propuesto
-
-El sistema propuesto tiene tres módulos principales los cuales serían:
-
-**Creación**:
-
-En este sistema se ven las características que tendría la creación del personaje que serán seleccionadas por el jugador.
-
-![Creacion](https://media.slid.es/uploads/1978114/images/9019120/pasted-from-clipboard.png)
-
-***
-
-En el sistema de gestión se dividirá en varios submódulos cada uno con funcionalidades en especifico
-
-**Gestión Características**:
-
-En este sistema se muestra como seria la funcionalidad de distribuir características del personaje.
-
-![Gestion Caracteristicas](https://media.slid.es/uploads/1978114/images/9019124/pasted-from-clipboard.png)
-
-***
-
-**Gestión Habilidades**:
-
-En el sistema de gestión de habilidades se muestran los pasos que el jugador debe seguir para la gestión de habilidades.
-
-![Gestion habilidades](https://media.slid.es/uploads/1978114/images/9019125/pasted-from-clipboard.png)
-
-***
-
-**Gestión Inventario**:
-
-Sistema que muestra las funcionalidades del inventario donde el jugador tendrá varias opciones a elegir.
-
-![Gestion inventario](https://media.slid.es/uploads/1978114/images/9019126/pasted-from-clipboard.png)
-
-***
-
-**Sistema de gestión general**:
-
-![Gestion general](https://media.slid.es/uploads/1978114/images/9019268/pasted-from-clipboard.png)
-
-***
-
-**Evolución**:
-
-Sistemas que muestran algunas opciones que podrá seleccionar el jugar cuando el personaje suba de nivel (evolución de personaje).
-
-![Evolucion 1](https://media.slid.es/uploads/1978114/images/9019254/pasted-from-clipboard.png)
-
-![Evolucion 2](https://media.slid.es/uploads/1978114/images/9019255/pasted-from-clipboard.png)
-***
-
-### Objetivos
-
-**OB1**: Generar interés en una cantidad x de posibles jugadores.
-
-**OB2**: Esperar una cantidad x de jugadores en los primeros meses
-
-**OB3**: Más del 50% de jugadores terminan el juego en al menos 1 mes.
-
-**OB4**: Conseguir un porcentaje alto en reseñas positivas.
-
-### 4.1 Perspectiva del proyecto
-
-
-El juego de rol “El héroe de las eras” es parecido a otros videojuegos en el mercado, al pertenecer al genero de RPG tiene sistemas base parecidos a las de otros juegos como la creación, la gestión y evolución del personaje, con la característica de que estos sistemas pueden ser más simples a esos mismos sistemas en otros juegos, lo que puede hacer mas interesante este juego a jugadores nuevos o poco experimentados con videojuegos de este género. Al igual que otros juegos este juego será distribuido por alguna plataforma de distribución digitales de videojuegos.
-
-
-***
-
-## 5: Características del proyecto
-
-Acciones que son realizadas por el jugador
-
-**C1**: Seleccionar raza y clase del personaje.
-
-**C2**: Elegir la apariencia del personaje.
-
-**C3**: Dar nombre al personaje.
-
-**C4**: Abrir y cerrar interfaces (características, habilidades, inventario).
-
-**C5**. Distribuir puntos de característica.
-
-**C6**. Ver y mejorar habilidades.
-
-**C7**. Ver objetos.
-
-**C8**. Equipar y desequipar objetos.
-
-**C9**. Subir de nivel al personaje.
-
-***
-
-## 6: Restricciones
-
-### Restricciones
-
-**R1**: El videojuego puede tener restricciones de edad que pueden variar según la región, país o sistema de clasificación, estas restricciones son dadas por los elementos que tiene el videojuego.
-
-**R2**: La descarga del videojuego estará disponible en algunas plataformas de distribución digital de videojuegos y es el jugador que deberá tener acceso a estas.
-
-**R3**: En el caso de que el jugador juegue en pc, esté deberá tener el hardware y software mínimo necesario para la ejecución del juego.
-
-**R4**: Dependiendo la plataforma y el dispositivo el jugador deberá contar con los periféricos necesarios para el funcionamiento del juego. (Controladores en consolas, teclado y ratón en pc, touchpad en móviles).
-
-***
-
-Limites
-**L1**: El juego no incluye guías de que hacer en momentos específicos del videojuego.
+### 5 Limites
+**L1**: EL software no contiene manejo de logística y distribución de productos el cual seria un desarrollo particular y adicional.
 
 
 ***
