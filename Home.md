@@ -102,12 +102,16 @@ Por una parte, se requiere minimizar la inversión del inventario, puesto que lo
 
 Como cada empresa tiene sus propias necesidades, no existe un software de inventario ideal para cada caso. Aun así, hay una serie de aspectos que se tienen que analizar antes de optar por un programa u otro:
 
-*Seguridad: toda la información acerca del inventario de la empresa va a estar recogida en el programa seleccionado. Si dicha información se pierde, la empresa no solo dejará de contar con datos esenciales para la toma de decisiones, sino que además tendría que solucionarlo gracias a una inversión monetaria cuantiosa. De ahí la importancia de considerar si la herramienta seleccionada cuenta con la protección adecuada (especialmente si los datos se almacenan en la nube) y ofrece la opción de hacer respaldos.
-*Precio: aunque sin duda resulta rentable a largo plazo, invertir en un programa de inventarios supone un gasto considerable. De ahí la importancia de calcular bien cuáles serán las necesidades de la empresa y seleccionar en consecuencia el programa más adecuado. De nada servirá invertir lo justo y no disponer de las funciones suficientes, aunque igual de poco efectivo sería pagar de más por funciones o características que la empresa no necesita.
-*Funciones incluidas: existen empresas que, bien por ser de un tamaño reducido o debido al sector al que pertenecen, no necesitan más que un registro del stock disponible con las entradas y salidas.Sin embargo, otras necesitan además una función para llevar un control de los proveedores o clientes o reportes continuos que faciliten la toma de decisiones.
-*Manejo: esnecesario calibrar también el nivel de conocimientos informáticos de los usuarios del programa. Si bien la mayoría ofrecen un manejo sencillo, puede ser interesante calcular el periodo de adaptación al nuevo programa y asegurarse de que se va a utilizar de forma óptima.
+***Seguridad:** toda la información acerca del inventario de la empresa va a estar recogida en el programa seleccionado. Si dicha información se pierde, la empresa no solo dejará de contar con datos esenciales para la toma de decisiones, sino que además tendría que solucionarlo gracias a una inversión monetaria cuantiosa. De ahí la importancia de considerar si la herramienta seleccionada cuenta con la protección adecuada (especialmente si los datos se almacenan en la nube) y ofrece la opción de hacer respaldos.
+
+***Precio:** aunque sin duda resulta rentable a largo plazo, invertir en un programa de inventarios supone un gasto considerable. De ahí la importancia de calcular bien cuáles serán las necesidades de la empresa y seleccionar en consecuencia el programa más adecuado. De nada servirá invertir lo justo y no disponer de las funciones suficientes, aunque igual de poco efectivo sería pagar de más por funciones o características que la empresa no necesita.
+
+***Funciones incluidas**: existen empresas que, bien por ser de un tamaño reducido o debido al sector al que pertenecen, no necesitan más que un registro del stock disponible con las entradas y salidas.Sin embargo, otras necesitan además una función para llevar un control de los proveedores o clientes o reportes continuos que faciliten la toma de decisiones.
+
+***Manejo:** esnecesario calibrar también el nivel de conocimientos informáticos de los usuarios del programa. Si bien la mayoría ofrecen un manejo sencillo, puede ser interesante calcular el periodo de adaptación al nuevo programa y asegurarse de que se va a utilizar de forma óptima.
 *Servicio de atención y/o soporte: igualmente, es útil conocer si se dispone de servicios de atención al cliente, si es gratuito y si el contacto se establece por teléfono, email, chat, etc. Asimismo, la existencia de guías de uso o tutoriales son un punto que valorar.
-*Dispositivos: si quieres un acceso sin restricciones a la herramienta de gestión de almacenes, valora también que puedas entrar desde cualquier dispositivo. Muchos programas ofrecen una aplicación para sistemas Android y iOS.
+
+***Dispositivos:** si quieres un acceso sin restricciones a la herramienta de gestión de almacenes, valora también que puedas entrar desde cualquier dispositivo. Muchos programas ofrecen una aplicación para sistemas Android y iOS.
 
 
 ### 4 Restricciones
