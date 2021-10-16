@@ -1,55 +1,71 @@
 # Visión
 
+### 1 Objetivo
 
-## 1: Introducción
-
-
-### 1.1 Objetivo
-
-El objetivo de este documento de visión es mostrar los elementos que son tenidos en cuenta en el desarrollo del proyecto juego de rol “El héroe de las eras”, y contextualizar a las personas que lean este documento sobre los elementos del proyecto.
+El presente proyecto consiste en el diseño de un sistema de control de inventarios y organización de productos farmacéuticos un desarrollo realizado para el cliente final Ricardo Bermúdez Osorio en el cual se detallan problemas con respecto a la administración de sus bodegas y farmacias con sus productos medicamentos .
 
 
-### 1.2 Definiciones, acrónimos y abreviaturas
+### 1.1 Conecte toda su empresa
 
-**RPG**: Siglas en ingles de role-playing game (juego de rol), Los juegos de rol son un genero de los videojuegos donde el jugador controla un personaje. El jugador puede tomar decisiones propias de como va a avanzar y gestionar su personaje en el videojuego.
+**CSI**: Cree una cadena de suministros inteligentes y adaptable
 
-**PI**: Parte interesada
-
-**U**: Usuario
-
-**OB**: Objetivo
-
-**C**: Característica
-
-**R**: Restricción 
-
-**PC**: Siglas en ingles de personal computer (Computador personal).
-
-**Single-player**: Hace referencia a videojuegos de un solo jugador.
+Actualmente las empresas buscan sobresalir y mantener en un mercado cada vez mas exigente y competitivo , se deben adaptar a las necesidades y requerimientos del consumidor , por esta razón deben tener el mejor aliado para así se fortalezcan su competitividad .
 
 
-### 1.3 Referencias:
+### 1.2 Objetivo general
 
-El documento de visión hace referencia a datos sobre el mercado de videojuegos de la página newzoo
+Diseñar un sistema de control de inventario y organización en cada bodega del producto terminado , las referencias sobre este mercado basado en.
 
-[https://newzoo.com/](https://newzoo.com/)
+[https://https://dynamics.microsoft.com//](https://https://dynamics.microsoft.com//)
 
 
-### 1.4 Visión general
+### 1.3 Alcance General
 
-El contenido del documento de visión esta numerado en secciones y subsecciones. Comenzando por **1.introducción**, **2.Posicionamiento**, **3. partes interesadas y usuarios**, **4. Visión general del proyecto**, **5. Características del proyecto**, **6. Restricciones**.
+1.3.1. Inventarios
 
-[1: Introducción](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#1-introducci%C3%B3n)
+Inventarios son bienes tangibles que se tienen para la venta en el curso ordinario del negocio o para ser consumidos en la producción de bienes o servicios para su posterior comercialización.
+Toda entidad manufacturera y de servicios cuenta en un momento dado con inventarios que dependiendo de su naturaleza llegan a ser clasificados. Los más mencionados son los inventarios de materia prima y de productos terminados .
+ 
+Dentro de las empresas farmacéuticas existen pocos elementos que jueguen un papel tan importante como los inventarios. Además de ser esenciales para todo proceso productivo, representan un gran porcentaje de la inversión en dichas empresas; por lo que la eficiencia con que sean manejados es un factor determinante en el éxito o fracaso.
 
-[2: Posicionamiento](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#2-posicionamiento)
+1.3.2.	Objetivos de los inventarios
 
-[3: Descripciones de la parte interesada y del usuario](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#3-descripciones-de-la-parte-interesada-y-del-usuario)
 
-[4: Visión general del proyecto](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#4-visi%C3%B3n-general-del-proyecto)
+Los principales objetivos de la gestión de stock (inventario) son:
 
-[5: Características del proyecto](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#5-caracter%C3%ADsticas-del-proyecto)
+•	Apoyar la rentabilidad de la compañía.
 
-[6: Restricciones](https://github.com/felipegv1/ingesoft-felipe-gil-valencia/wiki/Documento-de-Visi%C3%B3n#6-restricciones)
+•	Disminuir las ventas perdidas.
+
+•	Entregar oportunamente los productos.
+
+•	Dar un nivel adecuado de servicio con un costo de stock en equilibrio.
+
+•	Responder ante imprevistos de la demanda y la oferta.
+
+1.3.3.	Importancia de los inventarios
+
+
+La necesidad de tener existencias en almacén nace o tiene su origen en la utilidad que nos reportan estos stocks. Referidas a:
+•	Cantidad: disponer del artículo en la cantidad necesaria.
+
+•	Oportunidad: tener los productos en el momento o lugar deseado.
+
+•	Calidad: garantizar una calidad conveniente del bien en el momento de ser utilizado.
+•	Precio: disfrutar del artículo con los requisitos anteriores y al precio más económico.
+ 
+
+1.3.4 Clasificación de los costos de inventario
+
+
+Los costos asociados a los inventarios se dividen en:
+
+•	Costos de conservación (mantenimiento): Costos incurridos al tener un determinado nivel de existencias durante un lapso de tiempo específico. Son costos asociados con el mantenimiento y propiedad de los inventarios, tales como el costo de oportunidad del dinero invertido en ellos, el costo de almacenamiento (renta, calefacción, iluminación, refrigeración, seguridad, etc.), la depreciación, impuestos, seguros, deterioro y obsolescencia de los bienes.
+•	Costos de pedido (preparación): Costos asociados a las actividades necesarias para reabastecer los inventarios, desde el momento en que se emite la requisición de compra hasta que se recibe el pedido.
+•	Costos de agotamiento (falta de existencias): Costos incurridos al no poder satisfacer la demanda de los clientes. La magnitud del costo depende de si se permiten o no pedidos retroactivos.
+•	Costos de adquisición (producción): Es el costo directo asociado a la compra o a la producción de un bien.
+
+
 
 ***
 
@@ -57,18 +73,18 @@ El contenido del documento de visión esta numerado en secciones y subsecciones.
 ## 2: Posicionamiento
 
 ### 2.1 Oportunidad de negocio
-La industria de los videojuegos como negocio ha ido en crecimiento de forma acelerada en los últimos años como se muestra en la siguiente imagen de newzoo (empresa que recopila datos del mercado de videojuegos).
-![Imagen 1.  2012-2021 Mercado global de juegos](https://newzoo.com/wp-content/uploads/2018/04/Global_Games_Market_2012-2021_per_Segment-1-1536x864.png)
-Este crecimiento en el mercado de videojuegos se debe principalmente a la creciente disponibilidad de dispositivos móviles (smartphones) de los últimos años que han hecho que un gran número de personas tengan acceso a todo tipo de juegos.
+Una gestión eficaz del inventario puede suponer la diferencia entre conseguir una venta o dársela a la competencia. Si no cuentas con un buen control del almacén, si no sabes lo que tienes o dónde encontrarlo, será difícil que puedas venderlo.
+![Imagen 1.  software invent](https://intl-blog.imgix.net/wp-content/uploads/2019/03/Software-de-gesti%C3%B3n-de-inventarios.png)
+Un buen software de gestión de inventario puede arreglar este problema y además optimizar el estado de tu stock, manteniéndote al día de tus existencia y sabiendo qué pedidos tienes que hacer en cada momento. Te recomendamos encontrar una solución en los próximo meses para que no pierdas cientos, incluso miles, de euros en ingresos.
 
-![Mercado global de juegos 2021](https://newzoo.com/wp-content/uploads/2021/05/Newzoo_2021_Global_Games_Market_Per_Segment_2021-1024x576.png)
+![Mercado global de juegos 2021](https://www.contigoentufarmacia.com/arxius/imatgesbutlleti/Contigoentufarmacia_Robotizacion_Farmacia_500x500.png)
 
 Los datos anteriores evidencian que la industria de los videojuegos es un lugar con oportunidades de negocio actuales o/a futuro donde hay un crecimiento en los ingresos en el desarrollo de videojuegos en diferentes dispositivos. Cada vez hay más personas jugando que están dispuestas a adquirir(comprar) videojuegos o gastar dinero en micro transacciones dentro de los juegos.
 
 ![Generos de juegos en dispositivos moviles](https://media.slid.es/uploads/1978114/images/9019133/pasted-from-clipboard.png)
 
 
-En la anterior imagen se ven algunos de los géneros de videojuegos con mayores ingresos en dispositivos móviles (Google Play y iOS). Los juegos de rol son uno de los géneros con mayores ingresos en varios países por lo que hay buenas oportunidades de negocio en el desarrollo de este tipo de juegos.
+Entregue los productos siempre a tiempo, optimice la planificación de recursos, adáptese a los cambios en los modelos de negocio y garantice la continuidad del negocio manteniendo su rentabilidad.
 
 
 ### 2.2 Declaración de problema
