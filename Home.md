@@ -133,5 +133,5 @@ Son los diferentes diagramas que representan las funcionalidades del sistema
 
 **L1** : Autenticación sistema 
 
-![casouso1 ](https://ibb.co/Jvkh9QD.jpg)
+![casouso1 ](https://i.ibb.co/Cb0rf2R/casouso1.png)
 
