@@ -143,9 +143,11 @@ El sistema permitirá la gestión de cada usuario , al administrador o a un digi
 
 **L3* : Gestión Medicamentos
 
-E sistema permitirá al administrador de la farmacia la gestión de medicamentos, realizar cualquier acción establecida en el sistema con respecto a los datos de cada fármaco ingresado o por ingresar .
+E sistema permitirá a el operario de la farmacia la gestión de medicamentos, realizar cualquier acción establecida en el sistema con respecto a los datos de cada fármaco ingresado o por ingresar .
 
 ![casouso3 ](https://i.ibb.co/9WFrn0b/casouso3.png)
+
+
 
 
 
