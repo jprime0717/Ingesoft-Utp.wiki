@@ -135,3 +135,9 @@ Son los diferentes diagramas que representan las funcionalidades del sistema
 
 ![casouso1 ](https://i.ibb.co/Cb0rf2R/casouso1.png)
 
+**L2** : Gestión Usuario 
+
+El sistema permitirá la gestión de cada usuario , al administrador o a un digitador operativo , realizar acciones con respecto a los usuarios nuevos o ya registrados 
+
+![casouso2 ](https://i.ibb.co/r535HxS/casouso2.png)
+
