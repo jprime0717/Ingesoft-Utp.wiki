@@ -128,3 +128,10 @@ Como cada empresa tiene sus propias necesidades, no existe un software de invent
 ***
 
 ### 4 Casos de Uso 
+
+Son los diferentes diagramas que representan las funcionalidades del sistema 
+
+**L1** : Autenticación sistema 
+
+![casouso1 ](https://ibb.co/Jvkh9QD.jpg)
+
