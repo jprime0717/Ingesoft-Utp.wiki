@@ -173,7 +173,7 @@ como no funcionales del sistema.
 
 
 
-**H0**: Cuadro 10
+**H0**: Cuadro10
 ![requifun10 ](https://i.ibb.co/9qTMj6N/requifunc10.png)
 
 
