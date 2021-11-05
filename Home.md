@@ -135,7 +135,8 @@ como no funcionales del sistema.
 **L2**: Cuadro 1
 ![requifunc1 ](https://i.ibb.co/HPMz95j/requifunc1.png)
 
-![requifunc1 ](https://i.ibb.co/HPMz95j/requifunc1.png)
+**L3**: Cuadro 2
+![requifunc1 ](https://i.ibb.co/Xtbc0HW/requifunc2.png)
 
 
 ### 7 Casos de Uso 
