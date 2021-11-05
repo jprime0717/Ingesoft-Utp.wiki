@@ -126,8 +126,16 @@ Como cada empresa tiene sus propias necesidades, no existe un software de invent
 
 
 ***
+### 6 Casos de Uso
+**L1**: Requerimientos funcionales y no funcionales
 
-### 4 Casos de Uso 
+A continuación, se presentarán los diferentes requerimientos, tanto funcionales
+como no funcionales del sistema.
+
+![requifunc1 ](https://i.ibb.co/HPMz95j/requifunc1.png)
+
+
+### 7 Casos de Uso 
 
 Son los diferentes diagramas que representan las funcionalidades del sistema 
 
