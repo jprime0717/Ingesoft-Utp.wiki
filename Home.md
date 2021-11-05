@@ -158,6 +158,17 @@ como no funcionales del sistema.
 
 
 
+**H7**: Cuadro 7
+![requifunc1 ](https://i.ibb.co/7kxCMXM/requifunc7.png)
+
+
+
+**H8**: Cuadro 8
+![requifunc1 ](https://i.ibb.co/d7xzcTV/requifunc8.png)
+
+
+
+
 
 
 
