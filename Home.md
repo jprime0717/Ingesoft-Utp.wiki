@@ -132,10 +132,11 @@ Como cada empresa tiene sus propias necesidades, no existe un software de invent
 A continuación, se presentarán los diferentes requerimientos, tanto funcionales
 como no funcionales del sistema.
 
-**L2**: Cuadro 1
+**H1**: Cuadro 1
 ![requifunc1 ](https://i.ibb.co/HPMz95j/requifunc1.png)
 
-**L3**: Cuadro 2
+
+**H2**: Cuadro 2
 ![requifunc1 ](https://i.ibb.co/Xtbc0HW/requifunc2.png)
 
 
