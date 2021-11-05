@@ -174,7 +174,7 @@ como no funcionales del sistema.
 
 
 **H10**: Cuadro 10
-![requifunc10](https://i.ibb.co/9qTMj6N/requifunc10.png)
+![requifun10 ](https://i.ibb.co/9qTMj6N/requifunc10.png)
 
 
 
