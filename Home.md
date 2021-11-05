@@ -148,6 +148,21 @@ como no funcionales del sistema.
 ![requifunc1 ](https://i.ibb.co/HXYZWXD/requifunc4.png)
 
 
+**H5**: Cuadro 5
+![requifunc1 ](https://i.ibb.co/1Q49Vfc/requifunc5.png)
+
+
+
+**H6**: Cuadro 6
+![requifunc1 ](https://i.ibb.co/L0nd5Ck/requifunc6.png)
+
+
+
+
+
+
+
+
 ### 7 Casos de Uso 
 
 Son los diferentes diagramas que representan las funcionalidades del sistema 
