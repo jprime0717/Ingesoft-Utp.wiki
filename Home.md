@@ -137,34 +137,45 @@ como no funcionales del sistema.
 
 
 **H2**: Cuadro 2
-![requifunc1 ](https://i.ibb.co/Xtbc0HW/requifunc2.png)
+![requifunc2 ](https://i.ibb.co/Xtbc0HW/requifunc2.png)
 
 
 **H3**: Cuadro 3
-![requifunc1 ](https://i.ibb.co/1rhFg92/requifunc3.png)
+![requifunc3 ](https://i.ibb.co/1rhFg92/requifunc3.png)
 
 
 **H4**: Cuadro 4
-![requifunc1 ](https://i.ibb.co/HXYZWXD/requifunc4.png)
+![requifunc4 ](https://i.ibb.co/HXYZWXD/requifunc4.png)
 
 
 **H5**: Cuadro 5
-![requifunc1 ](https://i.ibb.co/1Q49Vfc/requifunc5.png)
+![requifunc5 ](https://i.ibb.co/1Q49Vfc/requifunc5.png)
 
 
 
 **H6**: Cuadro 6
-![requifunc1 ](https://i.ibb.co/L0nd5Ck/requifunc6.png)
+![requifunc6 ](https://i.ibb.co/L0nd5Ck/requifunc6.png)
 
 
 
 **H7**: Cuadro 7
-![requifunc1 ](https://i.ibb.co/7kxCMXM/requifunc7.png)
+![requifunc7 ](https://i.ibb.co/7kxCMXM/requifunc7.png)
 
 
 
 **H8**: Cuadro 8
-![requifunc1 ](https://i.ibb.co/d7xzcTV/requifunc8.png)
+![requifunc8 ](https://i.ibb.co/d7xzcTV/requifunc8.png)
+
+
+
+**H9**: Cuadro 9
+![requifunc9 ](https://i.ibb.co/6ryZskt/requifunc9.png)
+
+
+
+**H10**: Cuadro 10
+![requifunc10 ](https://i.ibb.co/9qTMj6N/requifunc10.png)
+
 
 
 
