@@ -308,12 +308,12 @@ usuario ingresa al sistema.
 **Jefe Inventarios**
 ![jefinvent ](https://i.ibb.co/fxqw8WY/jefe-Inventarios.png)
 
-
+****
 
 **Operario**
 ![operari ](https://i.ibb.co/jyYKQXx/Operario.png)
 
-
+****
 
 **Funcionario**
 ![funcionari ](https://i.ibb.co/VYjDXGy/funcionario.png)
