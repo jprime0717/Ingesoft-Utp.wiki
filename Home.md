@@ -264,7 +264,7 @@ externos.
 
 **Figura**   
 
-![Diagramacontex ](https://i.ibb.co/HrkHHzY/diagcontex.png)
+![Diagramacontex ](https://i.ibb.co/HKHkQkT/diagcontex.png)
 
 
 
