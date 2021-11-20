@@ -182,6 +182,11 @@ como no funcionales del sistema.
 **L3**: No Funcionales 👎 
 
 
+
+**H0**: nofunc0
+![requinofun0 ](https://i.ibb.co/17fXLP9/nofunc0.png)
+
+
 ***
 
 ### 7 Casos de Uso 
