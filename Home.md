@@ -326,12 +326,12 @@ usuario ingresa al sistema.
 **Inventario**
 ![inventari ](https://i.ibb.co/jJKPTj8/invetario-1.png)
 
-
+***
 
 **Requerimiento**
 ![requeri](https://i.ibb.co/ypJrJYG/requerim.png)
 
-
+***
 
 **administración**
 ![administracion](https://i.ibb.co/nLh1vFC/requerimiento.png)
