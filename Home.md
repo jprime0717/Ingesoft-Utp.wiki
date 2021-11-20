@@ -126,8 +126,7 @@ Como cada empresa tiene sus propias necesidades, no existe un software de invent
 
 
 ***
-### 6 Casos de Uso
-**L1**: Requerimientos funcionales y no funcionales
+### 6: Requerimientos funcionales y no funcionales
 
 A continuación, se presentarán los diferentes requerimientos, tanto funcionales
 como no funcionales del sistema.
