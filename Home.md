@@ -178,6 +178,8 @@ como no funcionales del sistema.
 ![requifun10 ](https://i.ibb.co/9qTMj6N/requifunc10.png)
 
 
+### 
+![func&nofunc ](https://i.ibb.co/4RT5W9H/func.png)
 
 **L3**: No Funcionales 👎 
 
