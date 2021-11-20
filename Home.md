@@ -299,6 +299,27 @@ usuario ingresa al sistema.
 
 
 
+### 9 Diseño 4+1 vista arquitectura
+
+**L1** Lógica 
+****
+**H1** 
+
+**Jefe Inventarios**
+![jefinvent ](https://i.ibb.co/fxqw8WY/jefe-Inventarios.png)
+
+
+
+**Operario**
+![operari ](https://i.ibb.co/jyYKQXx/Operario.png)
+
+
+
+**Funcionario**
+![funcionari ](https://i.ibb.co/VYjDXGy/funcionario.png)
+
+
+
 
 
 
