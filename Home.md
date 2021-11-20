@@ -280,3 +280,24 @@ físicos lo integran y como se relacionan entre sí.
 **Figura2**
 ![Diagcomp ](https://i.ibb.co/JmqvcLM/diagcomponentes.png)
 
+
+**L3**
+****
+Descripción de los diagramas : 
+
+• interfaz de usuario: la cual se encarga de la interacción con el usuario en donde este, podrá elegir diferentes
+acciones con respecto al sistema.
+
+• la gestión de medicamentos: usuario y factura, son aquellos elementos en donde el usuario podrá elegir las diferentes
+opciones de su sistema.
+
+• la base de datos: con la cual está conectada el sistema y es en donde se almacenan los diferentes datos e información que el
+usuario ingresa al sistema.
+
+
+• el servidor de correo: con el cual se conecta todo el sistema de notificación y alarmas propuestas por el administrador o a necesidad según requerimientos.
+
+
+
+
+
