@@ -250,6 +250,22 @@ E sistema permitirá a el operario de la farmacia la gestión de medicamentos, r
 ![casouso3 ](https://i.ibb.co/9WFrn0b/casouso3.png)
 
 
+***
+
+### 8 Patrón de Arquitectura
+
+**L1** : Arquitectura de referencia
+****
+**H1** Punto de vista de contexto:
+
+El diagrama de contexto representa las interacciones que tendrá el sistema con agentes
+externos. 
+
+
+**Figura**   
+
+![Diagramacontex ](https://i.ibb.co/HrkHHzY/diagcontex.png)
+
 
 
 
