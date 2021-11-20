@@ -319,7 +319,7 @@ usuario ingresa al sistema.
 ![funcionari ](https://i.ibb.co/VYjDXGy/funcionario.png)
 
 
-
+***
 **L2** Proceso
 ****
 
