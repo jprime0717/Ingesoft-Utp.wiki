@@ -187,6 +187,44 @@ como no funcionales del sistema.
 ![requinofun0 ](https://i.ibb.co/17fXLP9/nofunc0.png)
 
 
+
+
+**H1**: nofunc1
+![requinofun1 ](https://i.ibb.co/tXkwR5S/nofunc1.png)
+
+
+
+
+**H2**: nofunc2
+![requinofun2 ](https://i.ibb.co/n0dHgww/nofunc2.png)
+
+
+
+
+**H3**: nofunc3
+![requinofun3 ](https://i.ibb.co/mNPxjmb/nofunc3.png)
+
+
+
+
+
+**H4**: nofunc4
+![requinofun4 ](https://i.ibb.co/dMZ3jdM/nofunc4.png)
+
+
+
+
+
+**H5**: nofunc5
+![requinofun5 ](https://i.ibb.co/RPvXcSh/nofunc5.png)
+
+
+
+
+
+
+
+
 ***
 
 ### 7 Casos de Uso 
