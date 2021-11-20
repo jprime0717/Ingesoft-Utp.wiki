@@ -262,10 +262,21 @@ El diagrama de contexto representa las interacciones que tendrá el sistema con 
 externos. 
 
 
-**Figura**   
+**Figura1**   
 
 ![Diagramacontex ](https://i.ibb.co/HKHkQkT/diagcontex.png)
 
 
 
+**H2** Punto de vista funcional:
+
+**L2**  Diagrama de componentes:
+
+El diagrama de componentes describe la forma en que el sistema funciona, que componentes
+físicos lo integran y como se relacionan entre sí.
+
+
+
+**Figura2**
+![Diagcomp ](https://i.ibb.co/JmqvcLM/diagcomponentes.png)
 
