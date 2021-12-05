@@ -149,6 +149,9 @@ El método de clasificación propuesto fue la clasificación en orden alfabétic
 
 
 ****
+Clasificación de los Requerimientos 
+
+![requeriment](https://i.ibb.co/THr1Jks/FURP.png)
 
 ***
 
