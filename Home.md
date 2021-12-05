@@ -118,6 +118,7 @@ Como cada empresa tiene sus propias necesidades, no existe un software de invent
 ### 4 Restricciones
 
 **R1**: 
+requisito funcional del sistema 💯 
 
 ***
 
