@@ -148,6 +148,8 @@ Se propone un sistema de gestión, ya que la empresa es consciente de que el man
 El método de clasificación propuesto fue la clasificación en orden alfabético, logrando así la selección de los artículos con mayor relevancia en el inventario
 
 
+****
+
 ***
 
 ### 5 Limites
