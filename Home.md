@@ -120,6 +120,34 @@ Como cada empresa tiene sus propias necesidades, no existe un software de invent
 **R1**: 
 requisito funcional del sistema 💯 
 
+En este proceso en donde se define la arquitectura, componentes, interfaces y otras
+características del sistema planteado.
+El objetivo del diseño es producir varios modelos del sistema los cuales se podrán analizar
+antes de iniciar con la generación del código, este paso es en donde se establece la calidad
+que tendrá el software.
+
+
+Se hace un análisis de las necesidades del cliente para determinar las
+características del software y dependiendo de esto, se determinan los
+requerimientos del sistema.
+
+Estos requerimientos son obtenidos en una etapa anterior conocida como análisis.
+Los requerimientos se dividen en 3 tipos:
+
+• Requerimiento Funcional: aquel que describe lo que el sistema debe realizar.
+
+• Requerimiento no funcional: Se especifico detalles sobre el sistema y como
+debe realizar sus funciones; un ejemplo es el rendimiento.
+
+• Atributos de calidad: Especificaciones sobre el tipo de lenguaje con el que
+se desarrollara, el sistema operativo, entre otros.
+
+Por consiguiente : 
+
+Se propone un sistema de gestión, ya que la empresa es consciente de que el manejo y control de sus inventarios como el manejo de un inventario en bodega es importante para poder responder a la demanda de los clientes. la metodología propuesta tiene como finalidad establecer de forma sistemática un proceso para el cálculo de los inventarios de seguridad sobre un fundamento estadístico y con esto facilitar la adecuada toma de decisiones.
+El método de clasificación propuesto fue la clasificación en orden alfabético, logrando así la selección de los artículos con mayor relevancia en el inventario
+
+
 ***
 
 ### 5 Limites
