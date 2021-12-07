@@ -383,9 +383,6 @@ En el diagrama de clases podemos observar la estructura general del sistema con 
 clases definidas y las cuales se utilizarán para la fase de construcción, como también la
 manera como se relacionan entre ellas.
 
-*****
-![diadsag](https://i.ibb.co/gb0JMcn/digrer.png)
-
 
 ****
 
