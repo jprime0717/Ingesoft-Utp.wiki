@@ -385,7 +385,7 @@ manera como se relacionan entre ellas.
 
 ****
 
-![diagramaclas](https://i.ibb.co/T2Pyzn8/diagram01.png)
+![diagramaclas](https://i.ibb.co/pLRgGCm/diagram01.png)
 
 
 
