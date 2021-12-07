@@ -372,6 +372,24 @@ usuario ingresa al sistema.
 
 
 
+**************
+
+
+# Entrega de Diseño 
+
+###  1. Diagrama de clase :
+
+En el diagrama de clases podemos observar la estructura general del sistema con sus
+clases definidas y las cuales se utilizarán para la fase de construcción, como también la
+manera como se relacionan entre ellas.
+
+****
+
+![diagramaclas](https://i.ibb.co/T2Pyzn8/diagram01.png)
+
+
+
+
 
 
 
