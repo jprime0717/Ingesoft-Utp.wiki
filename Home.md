@@ -35,7 +35,7 @@ Los principales objetivos de la gestión de stock (inventario) son:
 
 •	Apoyar la rentabilidad de la compañía.
 
-•	Disminuir las ventas perdidas.
+•	Disminuir las perdidas en ventas.
 
 •	Entregar oportunamente los productos.
 
