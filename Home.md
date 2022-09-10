@@ -402,6 +402,14 @@ manera como se relacionan entre ellas.
 
 ![disecuencial](https://i.ibb.co/fCGpTTK/diagrma2.png)
 
+****# 9.Mockups :
+
+![Mockup](https://ibb.co/y4RRx70)
+
+
+
+
+
 
 
 
