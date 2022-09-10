@@ -404,7 +404,7 @@ manera como se relacionan entre ellas.
 
 ****# 9.Mockups :
 
-![Mockup](https://i.ibb.co/y4RRx70/mockup1.jpg)
+![Mockup](https://i.ibb.co/GHJJrN7/mockup1.jpg)
 
 
 
